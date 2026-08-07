@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">🚀 PHPCRM — Open Source CRM Software</h1>
+<h1 align="center">🚀 Mindread CRM Software</h1>
 
 <p align="center">
   <b>Self-hosted CRM to manage leads, customers, tasks & sales — free for commercial use.</b>
