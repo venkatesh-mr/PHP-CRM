@@ -45,7 +45,7 @@
 PHPCRM is a powerful web-based Customer Relationship Management (CRM) software offered in two editions —  
 **PHPCRM Open-Source (free, self-hosted)** and **PHPCRM Cloud (premium, fully hosted).**
 
-🌐 Website URL: https://www.phpcrm.com
+🌐 Website URL: https://www.mindreadtechnologies.com
 
 ### 🟢 PHPCRM Open-Source (Free Edition)
 Ideal for businesses and developers who want a CRM solution that is:
